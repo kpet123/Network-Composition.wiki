@@ -7,5 +7,9 @@ The tool in question is an application that encodes a given musical composition 
 ## Getting Started
 ### Installing
 STUFF HERE
+### Launching
+HOW TO LAUNCH APP FROM COMMAND LINE
 
-### Something else?
+## Resources
+1. (LINK) Tutorial (more in depth than above)
+2.  Development Log
